@@ -28,3 +28,7 @@ We would see:
 
 There are far more efficient ways to store memory, such as using matrices or even compressing the amount and item Id into one slot of one list, but Byte only uses matrices and lists in order for me to maintain my own sanity.
 
+To add a value to a list, the code required is:
+
+`numerical value->List 1[slot number]`
+
