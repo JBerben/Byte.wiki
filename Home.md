@@ -1,5 +1,8 @@
-### Welcome to the Byte wiki!
+![Title](http://i1160.photobucket.com/albums/q489/JTez/Byte_zps62gapw1t.png)
 
-This is a temporary home page.
+This wiki is dedicated to explaining the code of the game "Byte".
 
-- [Here is a link to how memory is organised](https://github.com/JBerben/Byte/wiki/Memory-Structure)
+This wiki could also be used to learn some fundamental ideas how to program using CASIO BASIC language.
+
+# Core
+- [Memory manipulation](https://github.com/JBerben/Byte/wiki/Memory-Structure)
